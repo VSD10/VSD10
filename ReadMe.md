@@ -1,4 +1,10 @@
 
+# 👋 Hi, I'm VS  
+Welcome to my GitHub profile!  
+💻 Student | 🚀 Aspiring Fullstack Developer | 🤖 AI Enthusiast  
+
+I’m exploring Fullstack, AI, and Open Source — building projects and learning by doing!  
+Scroll down to check out my work and connect with me 🌐  
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vsd10) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/vsd10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vsdh2004@gmail.com) 
 
